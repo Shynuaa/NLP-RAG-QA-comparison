@@ -2,6 +2,8 @@
 
 Проект по NLP: сравнение Retrieval-Augmented Generation (RAG) и Zero-Shot подходов на датасете TriviaQA.
 
+Доступ к outputs: https://drive.google.com/file/d/1upA8zXadZAOHFYzRiHKdmbjeEPoBaEM4/view?usp=sharing
+
 ## Описание проекта
 
 Проект исследует эффективность двух подходов к генерации ответов на вопросы:
